@@ -1,4 +1,7 @@
-# Project Specification — PyPort Scanner
+# Project Specification — 
+
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ## 01 — PROJECT OVERVIEW
 
