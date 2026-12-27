@@ -1,0 +1,1 @@
+"""Formatting and displaying scan results."""
